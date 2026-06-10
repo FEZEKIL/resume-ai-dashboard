@@ -1,0 +1,7 @@
+streamlit
+faiss-cpu
+sentence-transformers
+numpy
+PyPDF2
+ibm-watsonx-ai
+huggingface_hub<0.24
